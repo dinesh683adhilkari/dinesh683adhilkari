@@ -22,14 +22,14 @@
   <a href="https://www.thedevnova.com/">
     <img src="https://img.shields.io/badge/DevNova-0F172A?style=for-the-badge&logo=rocket&logoColor=white" alt="DevNova" />
   </a>
-  <a href="https://github.com/dinesh683adhilkari">
+  <a href="https://github.com/dinesh16adh">
     <img src="https://img.shields.io/badge/Second_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Second GitHub account" />
   </a>
 
   <br/><br/>
 
   <!-- Profile Views Badge -->
-  <img src="https://komarev.com/ghpvc/?username=dinesh16adh&label=Profile%20Views&color=0284c7&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=dinesh683adhilkari&label=Profile%20Views&color=0284c7&style=for-the-badge" alt="Profile views" />
 
 </div>
 
@@ -109,8 +109,8 @@
 ### 📊 GitHub Statistics
 
 <div align="center">
-  <a href="https://github.com/dinesh16adh">
-    <img height="180" src="https://github-stats-alpha.vercel.app/api?username=dinesh16adh&theme=tokyonight" alt="Dinesh's GitHub Stats" />
+  <a href="https://github.com/dinesh683adhilkari">
+    <img height="180" src="https://github-stats-alpha.vercel.app/api?username=dinesh683adhilkari&theme=tokyonight" alt="Dinesh's GitHub Stats" />
   </a>
 </div>
 
@@ -119,8 +119,8 @@
 ### 🔥 GitHub Streak
 
 <div align="center">
-  <a href="https://github.com/dinesh16adh">
-    <img height="165" src="https://streak-stats.demolab.com/?user=dinesh16adh&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <a href="https://github.com/dinesh683adhilkari">
+    <img height="165" src="https://streak-stats.demolab.com/?user=dinesh683adhilkari&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   </a>
 </div>
 
@@ -129,8 +129,8 @@
 ### 🏆 GitHub Trophies
 
 <div align="center">
-  <a href="https://github.com/dinesh16adh">
-    <img src="https://github-profile-trophy-alpha.vercel.app/?username=dinesh16adh&theme=tokyonight&column=7&margin-w=10&margin-h=10&no-bg=true&no-frame=true" alt="Dinesh's GitHub Trophies" width="100%" />
+  <a href="https://github.com/dinesh683adhilkari">
+    <img src="https://github-profile-trophy-alpha.vercel.app/?username=dinesh683adhilkari&theme=tokyonight&column=7&margin-w=10&margin-h=10&no-bg=true&no-frame=true" alt="Dinesh's GitHub Trophies" width="100%" />
   </a>
 </div>
 
@@ -140,7 +140,7 @@
 
 <!-- Needs .github/workflows/snake.yml in this repo -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/dinesh16adh/dinesh16adh/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" width="100%" />
+  <img src="https://raw.githubusercontent.com/dinesh683adhilkari/dinesh683adhilkari/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" width="100%" />
 </div>
 
 ---
